@@ -54,3 +54,9 @@ npx cap sync
 
 - **X (Twitter)**: [@Cheese_Ghostfox](https://x.com/Cheese_Ghostfox)
 - **Email**: cheese_ghostfox2025@outlook.com
+
+## 📄 License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+This project is licensed under the **[MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`) — MIT-style permissive terms for everyone except **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal evaluation/research models), with all text and data mining rights expressly reserved (including under Article 4(3) of EU Directive 2019/790).
